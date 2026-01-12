@@ -1,0 +1,133 @@
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background-color: #f5f6fa;
+  color: #1f2a44;
+}
+
+body {
+  margin: 0;
+  padding: 32px;
+}
+
+header {
+  margin-bottom: 24px;
+}
+
+header h1 {
+  margin: 0 0 8px;
+}
+
+header p {
+  margin: 0;
+  max-width: 720px;
+  color: #4b5563;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 10px 20px rgba(15, 23, 42, 0.08);
+}
+
+h2 {
+  margin-top: 0;
+}
+
+form {
+  display: grid;
+  gap: 16px;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+}
+
+.field label,
+.field span {
+  font-weight: 600;
+}
+
+input[type="number"] {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #cbd5f5;
+  font-size: 1rem;
+}
+
+.radio-group {
+  display: flex;
+  gap: 16px;
+}
+
+.checkbox label {
+  font-weight: 500;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+button {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  background: #1e3a8a;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button#resetForm {
+  background: #64748b;
+}
+
+button#snapOffset {
+  background: #0f766e;
+}
+
+button#loadExample {
+  background: #0ea5e9;
+}
+
+.output-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.output-grid p {
+  margin: 6px 0;
+}
+
+.warnings {
+  margin-top: 16px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #fef2f2;
+  color: #b91c1c;
+  display: none;
+}
+
+.warnings.active {
+  display: block;
+}
+
+.notes {
+  margin-top: 16px;
+  color: #475569;
+}
+
+.notes ul {
+  padding-left: 18px;
+}
